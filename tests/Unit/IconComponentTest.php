@@ -6,7 +6,7 @@ use WireUi\PhosphorIcons\Icon;
 
 function getIcons(string $variant): Collection
 {
-    $files = (new Finder())->files()->in(__DIR__ . "/../../src/views/components/{$variant}");
+    $files = (new Finder)->files()->in(__DIR__ . "/../../src/views/components/{$variant}");
 
     return collect($files)->map(fn (SplFileInfo $file) => [
         'icon'    => Str::of($file->getFilename())->before('.blade.php')->toString(),

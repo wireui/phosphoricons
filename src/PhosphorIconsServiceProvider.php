@@ -24,7 +24,7 @@ class PhosphorIconsServiceProvider extends ServiceProvider
             'wireui.phosphoricons.config',
         );
         $this->publishes(
-            ["{$rootDir}/views" => resource_path('views/vendor/wireui/phosphoricons')],
+            ["{$rootDir}/views" => resource_path('views/vendor/phosphor.icons')],
             'wireui.phosphoricons.views',
         );
     }
